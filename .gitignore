@@ -1,0 +1,10 @@
+# Environment & Secrets (NEVER commit)
+.env
+backend/.env
+.venv/
+backend/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+build/
+.dart_tool/
